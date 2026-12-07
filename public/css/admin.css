@@ -1,0 +1,240 @@
+body {
+  font-family: "Be Vietnam Pro", sans-serif;
+  background-color: #f8fafc;
+}
+
+body > div.pl-64 {
+  min-height: 100vh;
+}
+
+header.sticky {
+  border-color: #e2e8f0;
+  box-shadow: 0 1px 3px rgb(15 23 42 / 5%);
+}
+
+main {
+  animation: admin-page-enter 180ms ease-out both;
+}
+
+body > div.pl-64 > main {
+  width: 100%;
+  max-width: none;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 1.75rem;
+}
+
+main table tbody tr {
+  transition: background-color 140ms ease;
+}
+
+main input:not([type="checkbox"]),
+main select,
+main textarea {
+  transition: border-color 140ms ease, box-shadow 140ms ease, background-color 140ms ease;
+}
+
+main input:focus,
+main select:focus,
+main textarea:focus {
+  outline: none;
+}
+
+main input:focus-visible,
+main select:focus-visible,
+main textarea:focus-visible,
+main button:focus-visible,
+main a:focus-visible {
+  outline: 2px solid #2563eb;
+  outline-offset: 2px;
+}
+
+main button,
+main a[class*="rounded"] {
+  transition: color 140ms ease, background-color 140ms ease, border-color 140ms ease, box-shadow 140ms ease, transform 140ms ease;
+}
+
+main button:active {
+  transform: translateY(1px);
+}
+
+.admin-action-select,
+.admin-action-input {
+  min-width: 0;
+  border: 1px solid #e2e8f0;
+  border-radius: 9999px;
+  background-color: #f8fafc;
+  padding: 0.55rem 0.9rem;
+  color: #334155;
+  font-size: 0.75rem;
+  line-height: 1.25rem;
+  transition: background-color 140ms ease, border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.admin-action-select {
+  cursor: pointer;
+  background-color: #fff;
+}
+
+.admin-action-select:hover,
+.admin-action-input:hover {
+  border-color: #cbd5e1;
+  background-color: #fff;
+}
+
+.admin-action-select:focus,
+.admin-action-input:focus {
+  border-color: #93c5fd;
+  background-color: #fff;
+  box-shadow: 0 0 0 3px rgb(219 234 254 / 80%);
+  outline: none;
+}
+
+.admin-action-icon {
+  display: inline-flex;
+  width: 2.35rem;
+  height: 2.35rem;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid transparent;
+  border-radius: 9999px;
+  background-color: #eff6ff;
+  color: #2563eb;
+  transition: background-color 140ms ease, color 140ms ease, box-shadow 140ms ease, transform 140ms ease;
+}
+
+.admin-action-icon:hover {
+  background-color: #dbeafe;
+  box-shadow: 0 3px 8px rgb(37 99 235 / 14%);
+}
+
+.admin-action-icon--success {
+  background-color: #ecfdf5;
+  color: #047857;
+}
+
+.admin-action-icon--success:hover {
+  background-color: #d1fae5;
+  box-shadow: 0 3px 8px rgb(5 150 105 / 14%);
+}
+
+.admin-action-icon--danger {
+  background-color: #fff1f2;
+  color: #e11d48;
+}
+
+.admin-action-icon--danger:hover {
+  background-color: #ffe4e6;
+  box-shadow: 0 3px 8px rgb(225 29 72 / 12%);
+}
+
+.admin-action-link {
+  display: inline-flex;
+  min-height: 2rem;
+  align-items: center;
+  justify-content: center;
+  gap: 0.35rem;
+  border-radius: 9999px;
+  padding: 0.4rem 0.8rem;
+  background-color: #eff6ff;
+  color: #1d4ed8;
+  font-size: 0.75rem;
+  font-weight: 600;
+  transition: background-color 140ms ease, color 140ms ease;
+}
+
+.admin-action-link:hover {
+  background-color: #dbeafe;
+  color: #1e40af;
+}
+
+@keyframes admin-page-enter {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 767px) {
+  body > aside {
+    width: 4.5rem !important;
+  }
+
+  body > aside > div:first-child {
+    overflow: hidden;
+  }
+
+  body > aside > div:first-child > div:first-child {
+    justify-content: center;
+    padding-left: 0;
+    padding-right: 0;
+  }
+
+  body > aside > div:first-child > div:first-child > div:last-child,
+  body > aside nav > div > div:first-child {
+    display: none;
+  }
+
+  body > aside nav {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+
+  body > aside nav a {
+    justify-content: center;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+
+  body > aside nav a > span:not(.material-symbols-outlined),
+  body > aside nav a > span.ml-auto {
+    display: none;
+  }
+
+  body > aside nav a > div span:not(.material-symbols-outlined) {
+    display: none;
+  }
+
+  body > aside > div:last-child {
+    padding: 0.5rem;
+  }
+
+  body > aside > div:last-child form button {
+    justify-content: center;
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
+  }
+
+  body > aside > div:last-child form button span:not(.material-symbols-outlined) {
+    display: none;
+  }
+
+  body > div.pl-64 {
+    padding-left: 4.5rem;
+  }
+
+  body > div.pl-64 > header {
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+
+  body > div.pl-64 > main {
+    padding: 1.25rem !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}

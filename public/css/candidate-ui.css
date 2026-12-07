@@ -1,0 +1,320 @@
+body.candidate-page {
+  --candidate-primary: #00236f;
+  --candidate-secondary: #0051d5;
+  --candidate-ink: #0e1c2f;
+  --candidate-muted: #444651;
+  --candidate-background: #f9f9ff;
+  --candidate-surface: #ffffff;
+  --candidate-soft: #f0f3ff;
+  --candidate-border: #c5c5d3;
+  --color-primary: #0051d5;
+  --color-primary-dark: #00236f;
+  --navy: #00236f;
+  --ink: #0e1c2f;
+  --muted: #444651;
+  --blue: #0051d5;
+  --blue-dark: #00236f;
+  --pale: #f9f9ff;
+  --line: #c5c5d3;
+  --text-main: #0e1c2f;
+  --text-body: #444651;
+  --text-muted: #757682;
+  --text-strong: #0e1c2f;
+  --text-secondary: #444651;
+  --bg-main: #ffffff;
+  --bg-secondary: #f0f3ff;
+  --surface: #ffffff;
+  --surface-soft: #f9f9ff;
+  --surface-blue: #e7eeff;
+  --border-color: #c5c5d3;
+  --border-soft: #e1e6f0;
+  color: var(--candidate-ink);
+  background-color: var(--candidate-background);
+  font-family: "Be Vietnam Pro", sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+body.candidate-page h1 {
+  font-size: clamp(1.375rem, 2vw, 1.75rem);
+  line-height: 1.25;
+}
+
+body.candidate-page h2 {
+  font-size: 1.25rem;
+  line-height: 1.35;
+}
+
+body.candidate-page h3 {
+  font-size: 1rem;
+  line-height: 1.4;
+}
+
+body.candidate-page h4 {
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+body.candidate-page .text-headline-xl {
+  font-size: 1.875rem;
+  line-height: 1.25;
+}
+
+body.candidate-page .text-headline-lg {
+  font-size: 1.5rem;
+  line-height: 1.3;
+}
+
+body.candidate-page .text-headline-md {
+  font-size: 1.25rem;
+  line-height: 1.35;
+}
+
+body.candidate-page .text-headline-sm {
+  font-size: 1.125rem;
+  line-height: 1.4;
+}
+
+body.candidate-page .text-body-lg {
+  font-size: 1rem;
+  line-height: 1.55;
+}
+
+body.candidate-page .text-body-md,
+body.candidate-page .text-sm {
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+body.candidate-page .text-body-sm {
+  font-size: 0.8125rem;
+  line-height: 1.45;
+}
+
+body.candidate-page .text-label-lg {
+  font-size: 0.875rem;
+  line-height: 1.4;
+}
+
+body.candidate-page .text-label-md {
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+body.candidate-page .text-label-sm {
+  font-size: 0.6875rem;
+  line-height: 1.35;
+}
+
+body.candidate-page .text-xs,
+body.candidate-page [class~="text-[10px]"] {
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+body.candidate-page [class~="text-[9px]"] {
+  font-size: 0.6875rem;
+  line-height: 1.35;
+}
+
+body.candidate-page [class~="text-[11px]"] {
+  font-size: 0.75rem;
+  line-height: 1.4;
+}
+
+body.candidate-page #cv-preview [class~="text-[9px]"] {
+  font-size: 0.5625rem;
+}
+
+body.candidate-page #cv-preview [class~="text-[10px]"] {
+  font-size: 0.625rem;
+}
+
+body.candidate-page #cv-preview [class~="text-[11px]"] {
+  font-size: 0.6875rem;
+}
+
+body.candidate-page #cv-preview h2 {
+  font-size: 1.5rem;
+  line-height: 1.3;
+}
+
+body.candidate-page .bg-background,
+body.candidate-page .bg-slate-50 {
+  background-color: var(--candidate-background);
+}
+
+body.candidate-page .bg-slate-100 {
+  background-color: var(--candidate-soft);
+}
+
+body.candidate-page .bg-white,
+body.candidate-page .bg-surface-container-lowest {
+  background-color: var(--candidate-surface);
+}
+
+body.candidate-page .bg-blue-50 {
+  background-color: #eff4ff;
+}
+
+body.candidate-page .bg-blue-100 {
+  background-color: #dbe5ff;
+}
+
+body.candidate-page .bg-blue-600 {
+  background-color: var(--candidate-secondary);
+}
+
+body.candidate-page .bg-blue-700,
+body.candidate-page .bg-blue-900 {
+  background-color: var(--candidate-primary);
+}
+
+body.candidate-page .text-slate-900,
+body.candidate-page .text-slate-800,
+body.candidate-page .text-on-surface {
+  color: var(--candidate-ink);
+}
+
+body.candidate-page .text-slate-700,
+body.candidate-page .text-slate-600,
+body.candidate-page .text-slate-500,
+body.candidate-page .text-on-surface-variant {
+  color: var(--candidate-muted);
+}
+
+body.candidate-page .text-slate-400 {
+  color: #757682;
+}
+
+body.candidate-page .text-blue-900,
+body.candidate-page .text-blue-800,
+body.candidate-page .text-blue-700 {
+  color: var(--candidate-primary);
+}
+
+body.candidate-page .text-blue-600,
+body.candidate-page .text-blue-500 {
+  color: var(--candidate-secondary);
+}
+
+body.candidate-page .border-slate-100,
+body.candidate-page .border-slate-200,
+body.candidate-page .border-blue-100 {
+  border-color: #e1e6f0;
+}
+
+body.candidate-page .border-blue-200 {
+  border-color: #b8c9f2;
+}
+
+body.candidate-page .hover\:bg-blue-700:hover {
+  background-color: var(--candidate-primary);
+}
+
+body.candidate-page .hover\:text-blue-800:hover,
+body.candidate-page .hover\:text-blue-700:hover {
+  color: var(--candidate-primary);
+}
+
+body.candidate-page .focus\:border-blue-500:focus {
+  border-color: var(--candidate-secondary);
+}
+
+body.candidate-page .focus\:ring-blue-500:focus {
+  --tw-ring-color: var(--candidate-secondary);
+}
+
+body.candidate-page .from-slate-900 {
+  --tw-gradient-from: var(--candidate-primary);
+}
+
+body.candidate-page .to-blue-900 {
+  --tw-gradient-to: var(--candidate-secondary);
+}
+
+body.candidate-page .apply-page {
+  background: var(--candidate-background);
+}
+
+body.candidate-page .form-heading h1 {
+  font-size: clamp(1.375rem, 2vw, 1.75rem);
+  letter-spacing: -0.02em;
+}
+
+body.candidate-page .form-section h2 {
+  font-size: 1.125rem;
+  line-height: 1.4;
+}
+
+body.candidate-page .section-eyebrow {
+  color: var(--candidate-secondary);
+}
+
+body.candidate-page .application-form-card,
+body.candidate-page .application-job-card {
+  border-color: var(--candidate-border);
+  background-color: var(--candidate-surface);
+}
+
+body.candidate-page .form-heading p,
+body.candidate-page .form-section-description,
+body.candidate-page .form-group label,
+body.candidate-page .application-job-heading p,
+body.candidate-page .application-job-info,
+body.candidate-page .agreement {
+  color: var(--candidate-muted);
+}
+
+body.candidate-page .form-group input,
+body.candidate-page .form-group textarea {
+  border-color: var(--candidate-border);
+  color: var(--candidate-ink);
+  font-size: 0.875rem;
+}
+
+body.candidate-page .form-group input:focus,
+body.candidate-page .form-group textarea:focus {
+  border-color: var(--candidate-secondary);
+  box-shadow: 0 0 0 3px rgb(0 81 213 / 12%);
+}
+
+body.candidate-page .cv-upload {
+  border-color: var(--candidate-border);
+  background: var(--candidate-soft);
+}
+
+body.candidate-page .upload-icon,
+body.candidate-page .upload-button,
+body.candidate-page .selected-file {
+  border-color: #b8c9f2;
+  background: #eff4ff;
+  color: var(--candidate-secondary);
+}
+
+body.candidate-page .upload-content strong {
+  color: var(--candidate-ink);
+}
+
+body.candidate-page .upload-content span,
+body.candidate-page .character-count {
+  color: var(--candidate-muted);
+}
+
+body.candidate-page .upload-content span,
+body.candidate-page .character-count,
+body.candidate-page .tip p {
+  font-size: 0.75rem;
+}
+
+body.candidate-page .application-tips {
+  background: linear-gradient(135deg, var(--candidate-primary), var(--candidate-secondary));
+}
+
+body.candidate-page .view-job {
+  color: var(--candidate-secondary);
+}
+
+body.candidate-page .agreement input {
+  accent-color: var(--candidate-secondary);
+}
